@@ -1,0 +1,4 @@
+n.idea/
+*.imlnbuild/
+.gradle/
+out/
